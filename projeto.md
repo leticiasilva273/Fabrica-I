@@ -210,6 +210,8 @@ Distribuição do lead time: 31 issues entre 10 e 20 dias e 9 acima de 20 dias.
 
 **Fluxo Kanban no Milestone 2** (8 itens concluídos, apresentado em 20/10/2026):
 
+![Métricas do Milestone 2](img/metricas/metricas_m2.png)
+
 | MÉTRICA | VALOR |
 |:---|:---|
 | Lead Time (mediana, To Do → Done) | 181,8 h (faixa: 34,8 h a 498,4 h) |
@@ -218,6 +220,13 @@ Distribuição do lead time: 31 issues entre 10 e 20 dias e 9 acima de 20 dias.
 | Cycle Time P85 | 20,7 dias |
 
 Distribuição do Cycle Time: 3 itens em até 2 dias, 2 itens entre 5 e 10 dias e 3 itens acima de 20 dias.
+
+Tarefas por responsável no Milestone 2:
+
+| RESPONSÁVEL | ISSUES |
+|:---|:---:|
+| Thalita Peronico | 7 |
+| Ana Moura | 1 |
 
 ## Dificuldades e aprendizados
 
